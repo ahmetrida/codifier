@@ -12,11 +12,9 @@
 
 <p align="center"><sub><strong>Read-Only By Default</strong> &ensp; Codifier reads your source without running it. You decide which fixes to make.</sub></p>
 
-<p align="center"><a href="#demo">Watch&nbsp;Demo</a> &nbsp;·&nbsp; <a href="#start">Quick&nbsp;Start</a> &nbsp;·&nbsp; <a href="docs/beginner-guide.md">Beginner&nbsp;Guide</a> &nbsp;·&nbsp; <a href="https://github.com/ahmetrida/codifier/releases/latest">Latest&nbsp;Release</a></p>
+<p align="center"><a href="#demo">Watch&nbsp;Demo</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#start">Quick&nbsp;Start</a>&emsp; &emsp;<a href="docs/beginner-guide.md">Beginner&nbsp;Guide</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/ahmetrida/codifier/releases/latest">Latest&nbsp;Release</a></p>
 
 ---
-
-<br>
 
 ## <a name="demo"></a>Product Demo
 
@@ -24,25 +22,25 @@
 
 <sub>27 Seconds &ensp;·&ensp; Python Scan &ensp;·&ensp; Sample Project</sub>
 
-<br>
+---
 
 ## Key Architectural Features
 
-<details>
+<details open>
 <summary><strong>1. Python Checks</strong></summary>
 
 Find syntax errors, unused imports, complex functions and repeated code. Selected Ruff rules flag potential bugs and security issues for review.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>2. Reports & Privacy</strong></summary>
 
 Search, filter and expand findings offline. Reports can include file paths, project names, Git details and scan times. Review them before sharing.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>3. Quality Gates</strong></summary>
 
 A completed scan can fail the gate. The default allows zero errors and warnings. Exit codes are `0` for pass, `1` for fail and `2` for an incomplete or invalid scan.
@@ -55,7 +53,7 @@ codifier scan . --coverage coverage.xml --min-coverage 80
 
 </details>
 
-<details>
+<details open>
 <summary><strong>4. Baseline Comparison</strong></summary>
 
 Run the first command before editing and the second after your changes. Keep the folder, rules and tool versions consistent.
@@ -69,14 +67,14 @@ Add `--gate-new-findings` with a baseline to apply error and warning limits only
 
 </details>
 
-<details>
+<details open>
 <summary><strong>5. Dependency Advisories</strong></summary>
 
 Default scans stay offline. The optional `--check-advisories` flag sends package names and exact PyPI pins to the [Public OSV API](https://google.github.io/osv.dev/api/). Use it only for dependencies you can share.
 
 </details>
 
-<br>
+---
 
 ## Technology Stack
 
@@ -86,7 +84,7 @@ Default scans stay offline. The optional `--check-advisories` flag sends package
 | Reports | Terminal, HTML, JSON, SARIF |
 | Tests | Python unittest and GitHub Actions |
 
-<br>
+---
 
 ## Project Structure
 
@@ -97,7 +95,7 @@ Default scans stay offline. The optional `--check-advisories` flag sends package
 | `docs/` | Guides, limits and continuous integration |
 | `pyproject.toml` | Package requirements and CLI entry point |
 
-<br>
+---
 
 ## <a name="start"></a><a name="quick-start"></a>Quickstart & Installation
 
@@ -113,7 +111,7 @@ codifier scan . --format html --output report.html
 
 Open `report.html` in a browser. If the file already exists, choose a new output name.
 
-<details>
+<details open>
 <summary><strong>Option B · Preview A Report</strong></summary>
 
 ```sh
@@ -124,7 +122,7 @@ Open the printed local address. Keep the port private. Press `Ctrl+C` to stop th
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Project Settings</strong></summary>
 
 Place this table in the scanned project’s `pyproject.toml`. Explicit command-line thresholds take precedence.
@@ -139,7 +137,7 @@ max_warnings = 2
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Development</strong></summary>
 
 From a checkout of Codifier, install the package and run the tests.
@@ -151,7 +149,7 @@ python -m unittest discover -s tests -v
 
 </details>
 
-<br>
+---
 
 ## Report Navigation & Guides
 
@@ -159,13 +157,11 @@ python -m unittest discover -s tests -v
 
 [Technical Specification](docs/design.md) &nbsp;·&nbsp; [Changelog](CHANGELOG.md) &nbsp;·&nbsp; [Report Bug](https://github.com/ahmetrida/codifier/issues)
 
-<br>
+---
 
 ## License
 
 Distributed under the [MIT License](LICENSE).
-
-<br>
 
 ---
 
