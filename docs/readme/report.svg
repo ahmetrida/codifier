@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="34" viewBox="0 0 156 34" role="img" aria-label="SARIF Export">
+  <title>SARIF Export</title>
+  <rect width="156" height="34" rx="11" fill="#242C3C"/>
+  <path d="M87 0H145a11 11 0 0 1 11 11v12a11 11 0 0 1-11 11H87Z" fill="#6350AE"/>
+  <rect x=".5" y=".5" width="155" height="33" rx="10.5" fill="none" stroke="#FFFFFF" stroke-opacity=".16"/>
+  <g transform="translate(11 8)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2h6l4 4v10H3V2ZM10 2v5h5M6 10h6M6 13h4"/></g>
+  <g fill="#FFFFFF" font-family="DejaVu Sans,Verdana,sans-serif" font-weight="700" font-size="12">
+    <text x="55" y="21.4" text-anchor="middle">SARIF</text>
+    <text x="121.5" y="21.4" text-anchor="middle" fill="#FFFFFF">Export</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="155" height="34" viewBox="0 0 155 34" role="img" aria-label="HTML Report">
+  <title>HTML Report</title>
+  <rect width="155" height="34" rx="11" fill="#242C3C"/>
+  <path d="M85 0H144a11 11 0 0 1 11 11v12a11 11 0 0 1-11 11H85Z" fill="#BF4117"/>
+  <rect x=".5" y=".5" width="154" height="33" rx="10.5" fill="none" stroke="#FFFFFF" stroke-opacity=".16"/>
+  <g transform="translate(12 9) scale(.667)" fill="#FFFFFF"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></g>
+  <g fill="#FFFFFF" font-family="DejaVu Sans,Verdana,sans-serif" font-weight="700" font-size="12">
+    <text x="54" y="21.4" text-anchor="middle">HTML</text>
+    <text x="120" y="21.4" text-anchor="middle" fill="#FFFFFF">Report</text>
+  </g>
+</svg>
