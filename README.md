@@ -1,6 +1,11 @@
 <p align="center"><img src="docs/readme/logo.svg" width="88" height="88" alt="Codifier Logo"></p>
 
-<h3 align="center">Codifier: Python Code Quality Scanner</h3>
+<h3 align="center">
+  <picture>
+    <source media="(max-width: 720px)" srcset="docs/readme/title-narrow.svg">
+    <img src="docs/readme/title.svg" alt="Codifier: Python Code Quality Scanner">
+  </picture>
+</h3>
 
 <p align="center"><strong>Catch Issues Before You Commit.</strong></p>
 
@@ -14,13 +19,13 @@
 
 <p align="center"><a href="#demo">Watch&nbsp;Demo</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#start">Quick&nbsp;Start</a>&emsp; &emsp;<a href="docs/beginner-guide.md">Beginner&nbsp;Guide</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/ahmetrida/codifier/releases/latest">Latest&nbsp;Release</a></p>
 
-### <a name="demo"></a>Product Demo
+## <a name="demo"></a>Product Demo
 
 <img src="docs/readme/codifier.gif" width="960" alt="An offline scan finds three issues in a sample Python project. After manual edits, a second scan passes and shows three resolved findings.">
 
 <sub>27 Seconds &ensp;·&ensp; Python Scan &ensp;·&ensp; Sample Project</sub>
 
-### Key Architectural Features
+## Key Architectural Features
 
 <details open>
 <summary><strong>1. Python Checks</strong></summary>
@@ -70,7 +75,7 @@ Default scans stay offline. The optional `--check-advisories` flag sends package
 
 </details>
 
-### Technology Stack
+## Technology Stack
 
 | Layer | Technology |
 | --- | --- |
@@ -78,7 +83,7 @@ Default scans stay offline. The optional `--check-advisories` flag sends package
 | Reports | Terminal, HTML, JSON, SARIF |
 | Tests | Python unittest and GitHub Actions |
 
-### Project Structure
+## Project Structure
 
 | Path | Purpose |
 | --- | --- |
@@ -87,9 +92,9 @@ Default scans stay offline. The optional `--check-advisories` flag sends package
 | `docs/` | Guides, limits and continuous integration |
 | `pyproject.toml` | Package requirements and CLI entry point |
 
-### <a name="start"></a><a name="quick-start"></a>Quickstart & Installation
+## <a name="start"></a><a name="quick-start"></a>Quickstart & Installation
 
-#### Option A · Scan A Project
+### Option A · Scan A Project
 
 Use Python 3.11 or later in a virtual environment. Run these commands from the project you want to scan.
 
@@ -139,17 +144,17 @@ python -m unittest discover -s tests -v
 
 </details>
 
-### Report Navigation & Guides
+## Report Navigation & Guides
 
 [Supported Features And Limits](docs/support.md) &nbsp;·&nbsp; [GitHub Actions Example](docs/ci.md) &nbsp;·&nbsp; [CI Checks](https://github.com/ahmetrida/codifier/actions/workflows/python-tests.yml)
 
 [Technical Specification](docs/design.md) &nbsp;·&nbsp; [Changelog](CHANGELOG.md) &nbsp;·&nbsp; [Report Bug](https://github.com/ahmetrida/codifier/issues)
 
-### License
+## License
 
 Distributed under the [MIT License](LICENSE).
 
----
+## Contact
 
 **Codifier · Built By [Ahmet Rida](https://ahmetrida.com)**<br>
 *Python • Ruff • Offline Reports*
